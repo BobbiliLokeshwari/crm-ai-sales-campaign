@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+langchain-groq
+groq
+gspread
+google-auth
+requests
+python-dotenv
+pydantic
+apscheduler
